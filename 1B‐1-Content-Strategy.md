@@ -41,7 +41,7 @@ Kylie an interior designer needs more information about the indoor plants for he
 * Quick links to product categories
 2. Product Pages:
 
-* Sub-pages for different plant categories (e.g., Indoor Plants, Outdoor Plants)
+* Sub-pages for different plant categories (e.g. Outdoor Plants)
 * Product listings with images and descriptions
 * Add to cart and quick view options
 3. Gardening Tips and Tricks Blog:
