@@ -9,12 +9,11 @@ Ram a probable customer wants to setup a vertical garden at his home and wants t
 ### User 2
 Reena a research student want to know more about the plants in comox valley for her research purpose.
 ### User 3
-Kylie an interior designer needs more information about the indoor plants for her new projects
-
+Kylie an expert gardener needs more information about the outdoor plants for her new garden project for the senior village.
 ##  Need statements
 * Ram needs a way to get different plants so that he can built a vertical garden in the adapted space.
 * Reena, a research student needs a way to learn more about the plants so that she can prepare her research paper.
-* Kylie, an interior designer needs a way to checkout a range of indoor plants so that she can design her new project.
+* Kylie, an expert gardener needs a way to checkout a range of outdoor plants so that she can design a beautiful outdoor garden for the senior village.
 ## Call to actions
 * For the goal of increasing sales: CTA: "Shop Now for a Green Tomorrow!"
 * For the goal of enhancing user engagement: CTA: "Explore Our Gardening Tips and Tricks!"
