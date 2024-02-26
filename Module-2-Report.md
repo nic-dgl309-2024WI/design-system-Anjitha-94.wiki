@@ -26,5 +26,7 @@
 * I applied the fonts to the design system
 * Add enough comments to the CSS rule set and HTML block code.
 * Applied BEM appropriately
+## Reflection
+By doing this presentation i learned the importance of good comment in the code and the usage of utility classes as this will improve the code rearrangement. And the documentation has a vital role in project as this will ensures what we have to do and how much we complete.
 
 
