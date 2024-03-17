@@ -25,4 +25,7 @@
 
 
   So in my new wireframe I added the about and contact page information and also added the gift certificate form in an accordion such as with three slide forms And also added breadcrumbs and contact forms in the wireframe
+
+## Reflections
+I have learned the importance of wireframes before creating a website. And by watching the wireframe we should understand the flow of pages and its properties
  
