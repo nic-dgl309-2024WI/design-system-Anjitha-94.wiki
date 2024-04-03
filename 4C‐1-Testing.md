@@ -15,3 +15,14 @@ Yes I used merriweather font for heading and lora for body content
 
 ![html_validator](https://github.com/nic-dgl309-2024WI/design-system-Anjitha-94/assets/122707518/9663df3b-2af7-47c1-be80-ada0287b9e33)
 ##Performance testing 
+
+
+https://pagespeed.web.dev/analysis/https-akarutharabalakrishnan-imgd-ca-dgl309-akarutharabalakrishnan-imgd-ca-design-system-Anjitha-94/3300cijowj?form_factor=desktop
+##Accessibility testing 
+
+![Webwave](https://github.com/nic-dgl309-2024WI/design-system-Anjitha-94/assets/122707518/4cfda936-dc54-44eb-86ef-a2ba0726ed4f)
+
+
+After editing the code
+![After webwave](https://github.com/nic-dgl309-2024WI/design-system-Anjitha-94/assets/122707518/04eac0e7-0362-4928-b278-ca1dfe5342a2)
+
