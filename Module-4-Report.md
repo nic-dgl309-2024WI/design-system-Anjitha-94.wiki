@@ -1,7 +1,26 @@
 # Report and project revisions
 
 ## Tasks
- During my presentation, I got various suggestions to improve my website and completed it within my level.
+
+In my Website I have created almost all task described in the Design System
+* Selection of colors for the website
+* Choosing of Typography(fonts) for the website
+* Selection of logo to the website
+* Defining Spacing classes and container classes
+* Including Navbars, Carousel, Pagination,  Hero, Cards, List, Forms, Accordion, Footer, Breadcrumbs in the website in the bootstrap format which will uses all the predefined functions in the required website
+
+## Feedbacks
+During my presentation, I got various suggestions to improve my website and completed it within my level.
+* Add logo  
+* Fix spelling and grammar
+* Add carots to accordion 
+* Adjust vertical spacing 
+* Fix footer 
+* Fix spacing on mobile 
+* Complete design system
+ 
+##Revisions
+From the above feedbacks, I made these corrections to my website. 
 
 * Add the logo 
 
@@ -30,3 +49,6 @@ My footer is not in readable colors I change the background color to make it acc
 * Complete design system
 
 I completed the remaining pages in design system.
+
+## Reflections.
+Even though the website is only for the homepage we need to create almost all sections that may needed for the other pages rather than the home page. It would have been awesome if we did the website along with the design system least when we created spacing and container classes as this may have reduced the workload at the last moment. Also the feedbacks on every presentation can lead to an amazing website for everyone.
